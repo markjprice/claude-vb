@@ -73,11 +73,20 @@ In the print book, the mode selector uses **Home**, as shown in *Figure 2.2B*:
 
 Since **September 16, 2026**, Anthropic has been rolling out a new experience that merges chat and Claude Cowork into a single conversation. You no longer choose a mode before you start. You just ask for what you need, and Claude decides whether to answer quickly or work through a bigger task, such as research, a report, a spreadsheet, or a presentation.
 
+The following screenshot shows the Claude desktop app on December 9th, 2026:
+- The old Home/Code switch are now icons in the top bar and labelled **Claude** and **Code**.
+- **Search** has moved into the left navigation sidebar.
+- **Design** has moved from a separate app into the left navigation sidebar.
+- **Plugins** replaces **Customize** and groups **Connectors** and **Skills**.
+- The chat box doesn't have a Chat/Cowork switch any more. Claude will decide how to handle your request from what you prompt.
+- The model and effort selector as moved below the chat box.
+- A **Project or folder** selector and a **Permission mode** selector have been added below the chat box.
+
+![The new Claude desktop app with merged chat and Cowork](docs/assets/figure2-2b-new.png)
+
 **How to tell whether you have it:** If your message box still shows **Chat** and **Cowork** options, you don't have the new experience yet. Keep using chat and Cowork as the book describes until your account moves over. Once it does, you can't switch back.
 
 **Who gets it:** It is rolling out gradually, starting with Pro and Max plans on web, desktop, and mobile. On Team (in beta) and Enterprise plans, it's available where an administrator has turned on **Chat and Cowork unified**.
-
-> **Update (November 2026):** The unified experience is now generally available on Team plans (November 12, 2026). Since November 16, 2026, it is on by default for eligible existing Enterprise organizations. Since November 10, 2026, it is also on by default in current Claude Desktop versions used through Amazon Bedrock, Google Cloud, and Microsoft Foundry. Source: [Claude changelog](https://claude.com/changelog)
 
 **What stays the same:** The model picker and the **Code** tab are where they were. Your chats, Cowork tasks, projects, connectors, skills, artifacts, and files carry over.
 
